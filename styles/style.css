@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    font-family: sans-serif;
+    padding: 0;
+}
+
+.h_t {
+    display: none;
+}
+
+
+@media (max-width:510px) {
+
+    .h_k {
+        display: none;
+    }
+
+    .h_t {
+        display: block;
+        width: 100%;
+        height: 850px;
+    }
+
+    .dd {
+        display: none;
+    }
+
+    .dddd {
+        width: 90%;
+        margin: auto;
+        display: block;
+
+
+    }
+
+    .wrr {
+
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+
+    }
+
+    .darr {
+        margin-left:20px ;
+    }
+    .kom{
+display: none;
+    }
+
+}
